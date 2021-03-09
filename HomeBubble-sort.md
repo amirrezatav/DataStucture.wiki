@@ -2,4 +2,5 @@ Bubble sort is a simple sorting algorithm. This sorting algorithm is comparison-
 
 How Bubble Sort Works?
 We take an unsorted array for our example. Bubble sort takes Ο(n2) time so we're keeping it short and precise.
+
 ![](https://www.tutorialspoint.com/data_structures_algorithms/images/bubble_sort_0.jpg)
