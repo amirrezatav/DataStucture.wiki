@@ -69,6 +69,6 @@ Pseudocode of BubbleSort algorithm can be written as follows −
 One more issue we did not address in our original algorithm and its improvised pseudocode, is that, after every iteration the highest values settles down at the end of the array. Hence, the next iteration need not include already sorted elements. For this purpose, in our implementation, we restrict the inner loop to avoid already sorted values.
 
 
-* To know about **bubble sort implementation in C++ **programming language, please [Click Here](https://github.com/amirrezatav/DataStucture/blob/main/bubbleSort.cpp).
+* To know about **bubble sort implementation in C++** programming language, please [Click Here](https://github.com/amirrezatav/DataStucture/blob/main/bubbleSort.cpp).
 
 
