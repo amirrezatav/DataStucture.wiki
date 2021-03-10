@@ -54,7 +54,18 @@ Now we should look into some practical aspects of bubble sort.
 # Algorithm
 We assume list is an array of n elements. We further assume that swap function swaps the values of the given array elements.
 
-![Algorithm](https://uupload.ir/files/4g4g_screenshot_2021-03-09_172531.png)
+         begin BubbleSort(list)
+
+            for all elements of list
+               if list[i] > list[i+1]
+                  swap(list[i], list[i+1])
+               end if
+            end for
+   
+            return list
+   
+         end BubbleSort
+
 
 # Pseudocode
 We observe in algorithm that Bubble Sort compares each pair of array element unless the whole array is completely sorted in an ascending order. This may cause a few complexity issues like what if the array needs no more swapping as all the elements are already ascending.
@@ -63,7 +74,34 @@ To ease-out the issue, we use one flag variable swapped which will help us see i
 
 Pseudocode of BubbleSort algorithm can be written as follows −
 
-![Pseudocode of BubbleSort](https://uupload.ir/files/tpay_screenshot_2021-03-09_172523.png)
+      procedure bubbleSort( list : array of items )
+
+         loop = list.count;
+   
+         for i = 0 to loop-1 do:
+            swapped = false
+		
+            for j = 0 to loop-1 do:
+            
+               /* compare the adjacent elements */   
+               if list[j] > list[j+1] then
+                  /* swap them */
+                  swap( list[j], list[j+1] )		 
+                  swapped = true
+               end if
+               
+            end for
+      
+            /*if no number was swapped that means 
+            array is sorted now, break the loop.*/
+            
+            if(not swapped) then
+               break
+            end if
+      
+         end for
+   
+      end procedure return list
 
 # Implementation
 One more issue we did not address in our original algorithm and its improvised pseudocode, is that, after every iteration the highest values settles down at the end of the array. Hence, the next iteration need not include already sorted elements. For this purpose, in our implementation, we restrict the inner loop to avoid already sorted values.
